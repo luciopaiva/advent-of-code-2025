@@ -50,6 +50,18 @@ document.getElementById("back-home")?.addEventListener("click", (e) => {
     window.location.hash = "";
 });
 
+document.getElementById("load-example")?.addEventListener("click", () => {
+    if (currentDay) {
+        (document.getElementById("input") as HTMLTextAreaElement).value = currentDay.exampleInput;
+    }
+});
+
+document.getElementById("load-puzzle")?.addEventListener("click", () => {
+    if (currentDay) {
+        (document.getElementById("input") as HTMLTextAreaElement).value = currentDay.puzzleInput;
+    }
+});
+
 document.getElementById("solve-part1")?.addEventListener("click", () => {
     if (currentDay) {
         const result = currentDay.solvePart1(getInput());

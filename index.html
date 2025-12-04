@@ -7,15 +7,37 @@
   </head>
   <body>
     <div id="app">
-      <h1>🎄 Advent of Code 2025 🎄</h1>
-      <p>Solutions for <a href="https://adventofcode.com/2025" target="_blank">Advent of Code 2025</a></p>
-      <nav>
-        <ul>
-          <li><a href="/day1.html">Day 1</a></li>
-          <li><a href="/day2.html">Day 2</a></li>
-          <!-- Add more days as you solve them -->
-        </ul>
-      </nav>
+      <div id="home">
+        <h1>🎄 Advent of Code 2025 🎄</h1>
+        <p>Solutions for <a href="https://adventofcode.com/2025" target="_blank">Advent of Code 2025</a></p>
+        <nav>
+          <ul>
+            <li><a href="#day1" class="day-link" data-day="1">Day 1</a></li>
+            <li><a href="#day2" class="day-link" data-day="2">Day 2</a></li>
+            <!-- Add more days as you solve them -->
+          </ul>
+        </nav>
+      </div>
+
+      <div id="day-view" style="display: none;">
+        <h1>🎄 Day <span id="day-number"></span> 🎄</h1>
+        <p><a href="#" id="back-home">← Back to Home</a></p>
+        <p><a id="problem-link" href="" target="_blank">View Problem</a></p>
+        
+        <section>
+          <h2>Part 1</h2>
+          <textarea id="input" rows="10" cols="50" placeholder="Paste your input here..."></textarea>
+          <br />
+          <button id="solve-part1">Solve Part 1</button>
+          <p>Result: <span id="result-part1">-</span></p>
+        </section>
+
+        <section>
+          <h2>Part 2</h2>
+          <button id="solve-part2">Solve Part 2</button>
+          <p>Result: <span id="result-part2">-</span></p>
+        </section>
+      </div>
     </div>
     <script type="module" src="/src/main.ts"></script>
   </body>

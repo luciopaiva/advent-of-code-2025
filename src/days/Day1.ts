@@ -5,14 +5,6 @@ export class Day1 extends Day {
         return 1;
     }
 
-    get exampleInput(): string {
-        return ``;
-    }
-
-    get puzzleInput(): string {
-        return ``;
-    }
-
     solvePart1(input: string): number {
         // TODO: Implement Part 1 solution
         console.log("Input:", input);

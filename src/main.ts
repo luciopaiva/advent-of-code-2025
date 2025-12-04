@@ -50,15 +50,31 @@ document.getElementById("back-home")?.addEventListener("click", (e) => {
     window.location.hash = "";
 });
 
-document.getElementById("load-example")?.addEventListener("click", () => {
+document.getElementById("load-example")?.addEventListener("click", async () => {
     if (currentDay) {
-        (document.getElementById("input") as HTMLTextAreaElement).value = currentDay.exampleInput;
+        try {
+            const response = await fetch(currentDay.exampleInputPath);
+            if (!response.ok) throw new Error("File not found");
+            const text = await response.text();
+            (document.getElementById("input") as HTMLTextAreaElement).value = text;
+        } catch (e) {
+            console.error("Failed to load example input:", e);
+            alert("Example input file not found");
+        }
     }
 });
 
-document.getElementById("load-puzzle")?.addEventListener("click", () => {
+document.getElementById("load-puzzle")?.addEventListener("click", async () => {
     if (currentDay) {
-        (document.getElementById("input") as HTMLTextAreaElement).value = currentDay.puzzleInput;
+        try {
+            const response = await fetch(currentDay.puzzleInputPath);
+            if (!response.ok) throw new Error("File not found");
+            const text = await response.text();
+            (document.getElementById("input") as HTMLTextAreaElement).value = text;
+        } catch (e) {
+            console.error("Failed to load puzzle input:", e);
+            alert("Puzzle input file not found");
+        }
     }
 });
 

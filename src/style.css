@@ -65,6 +65,41 @@ nav li:hover {
   border-color: #00cc00;
 }
 
+textarea {
+  background-color: #10101a;
+  color: rgba(255, 255, 255, 0.87);
+  border: 1px solid #333340;
+  border-radius: 4px;
+  padding: 0.5rem;
+  font-family: monospace;
+  resize: vertical;
+  width: 100%;
+  max-width: 600px;
+}
+
+button {
+  background-color: #10101a;
+  color: #00cc00;
+  border: 1px solid #333340;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 0.5rem;
+}
+
+button:hover {
+  background-color: #1a1a2e;
+  border-color: #00cc00;
+}
+
+section {
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px solid #333340;
+  border-radius: 8px;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #0f0f23;

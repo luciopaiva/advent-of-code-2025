@@ -5,7 +5,7 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  background-color: #0f0f23;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -15,11 +15,11 @@
 
 a {
   font-weight: 500;
-  color: #646cff;
+  color: #00cc00;
   text-decoration: inherit;
 }
 a:hover {
-  color: #535bf2;
+  color: #99ff99;
 }
 
 body {
@@ -33,6 +33,8 @@ body {
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
+  color: #00cc00;
+  text-shadow: 0 0 5px #00cc00;
 }
 
 #app {
@@ -42,55 +44,48 @@ h1 {
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vanilla:hover {
-  filter: drop-shadow(0 0 2em #3178c6aa);
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
 }
 
-.card {
-  padding: 2em;
+nav li {
+  padding: 0.5rem 1rem;
+  background-color: #10101a;
+  border: 1px solid #333340;
+  border-radius: 4px;
 }
 
-.read-the-docs {
-  color: #888;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+nav li:hover {
+  background-color: #1a1a2e;
+  border-color: #00cc00;
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    color: #213547;
-    background-color: #ffffff;
+    color: #0f0f23;
+    background-color: #f0f0f0;
+  }
+  h1 {
+    color: #006600;
+    text-shadow: none;
+  }
+  a {
+    color: #006600;
   }
   a:hover {
-    color: #747bff;
+    color: #009900;
   }
-  button {
-    background-color: #f9f9f9;
+  nav li {
+    background-color: #ffffff;
+    border-color: #cccccc;
+  }
+  nav li:hover {
+    background-color: #f5f5f5;
+    border-color: #006600;
   }
 }
